@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Registration | VIT Chennai</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23363f6e'/><text x='32' y='42' font-family='Georgia,serif' font-size='27' font-weight='bold' fill='white' text-anchor='middle'>VIT</text></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="brand"><img src="vit-logo.png" alt="Vellore Institute of Technology logo"></div>
+<header>
+  <h1>Event Managers Club</h1>
+  <p>Vellore Institute of Technology, Chennai Campus</p>
+  <nav>
+    <button data-view="events" class="active">Events</button>
+    <button data-view="admin">Organiser</button>
+  </nav>
+</header>
+<main>
+  <p id="message" role="status"></p>
+
+  <section id="events">
+    <ul id="eventList"></ul>
+    <form id="registerForm">
+      <h2>Register for an event</h2>
+      <label>Event <select name="eventId" required></select></label>
+      <label>Name <input name="name" required></label>
+      <label>Email <input name="email" type="email" required></label>
+      <label>Register number <input name="regNo" required></label>
+      <button>Register</button>
+    </form>
+  </section>
+
+  <section id="admin" hidden>
+    <form id="eventForm">
+      <h2>Add event</h2>
+      <label>Title <input name="title" required></label>
+      <label>Date <input name="date" type="date" min="2022-01-01" max="2022-04-30" required></label>
+      <label>Venue <input name="venue" required></label>
+      <label>Seats <input name="seats" type="number" min="1" required></label>
+      <button>Add event</button>
+    </form>
+    <h2>Participants (<span id="count"></span>)</h2>
+    
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Ticket</th><th>Name</th><th>Email</th><th>Reg. no.</th><th>Event</th><th>Action</th></tr></thead>
+        <tbody id="participants"></tbody>
+      </table>
+    </div>
+    <button id="exportBtn">Download CSV</button>
+  </section>
+</main>
+<footer>
+  <strong>Mohamed Riyaz S</strong>
+  <p>Committee Member, Event Managers Club · Event Organiser</p>
+  <a href="https://www.linkedin.com/in/mohamed-riyaz-s07/" target="_blank" rel="noopener">LinkedIn profile</a>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

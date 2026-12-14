@@ -1,0 +1,32 @@
+:root { --navy:#363f6e; --blue:#1b7aab; --gold:#b8964f; --paper:#f5f6fa; --line:#dde0ea; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Source Sans 3", "Segoe UI", sans-serif; font-size:1.05rem; background:var(--paper); color:#1f2440; }
+h1, h2, h3 { font-family:"EB Garamond", Georgia, serif; color:var(--navy); margin:0 0 .5rem; }
+.brand { background:#fff; padding:1rem; text-align:center; }
+.brand img { width:min(360px, 90%); }
+header { background:var(--navy); color:#fff; text-align:center; padding:2.5rem 1rem 1.5rem; border-top:4px solid var(--gold); }
+header h1 { color:#fff; font-size:clamp(2rem, 6vw, 3.2rem); }
+header p { margin:0 0 1.5rem; }
+main { max-width:64rem; margin:auto; padding:1rem; }
+button { font:inherit; font-weight:600; padding:.6rem 1.4rem; border:0; border-radius:6px; background:var(--navy); color:#fff; cursor:pointer; }
+button:hover { background:var(--blue); }
+nav button { background:transparent; border:1px solid var(--gold); margin:0 .25rem; }
+nav button.active { background:var(--gold); color:#1f2440; }
+ul { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(17rem, 1fr)); gap:1.25rem; }
+li, form { background:#fff; border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 24px rgba(54,63,110,.08); padding:1.5rem; }
+li { border-top:4px solid var(--gold); }
+li h3 { font-size:1.7rem; }
+li p { margin:.25rem 0; }
+form { display:grid; gap:.9rem; max-width:36rem; margin:1.5rem auto; }
+label { display:grid; gap:.25rem; font-weight:600; }
+input, select { font:inherit; padding:.6rem; border:1px solid var(--line); border-radius:6px; width:100%; }
+.scroll { overflow:auto; max-height:32rem; border:1px solid var(--line); border-radius:10px; margin-bottom:1rem; background:#fff; }
+table { width:100%; border-collapse:collapse; white-space:nowrap; }
+th, td { text-align:left; padding:.6rem .8rem; border-bottom:1px solid var(--line); }
+th { position:sticky; top:0; background:var(--navy); color:#fff; }
+tbody tr:nth-child(even) { background:var(--paper); }
+td button { padding:.25rem .7rem; }
+#message { font-weight:600; color:var(--blue); text-align:center; }
+footer { background:var(--navy); color:#fff; text-align:center; padding:2rem 1rem; margin-top:2rem; border-top:4px solid var(--gold); }
+footer p { margin:.25rem 0 .75rem; }
+footer a { color:#fff; }
